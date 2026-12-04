@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Découvrir les glucides : rôle, types, sources alimentaires et recommandations simples."
+    />
+    <title>Les glucides, l'énergie essentielle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #18352e;
+        --cream: #f7f5ed;
+        --paper: #fffdf7;
+        --green: #255d4b;
+        --lime: #bedb73;
+        --orange: #ef9a57;
+        --pink: #e89d91;
+        --line: #dfe3d6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--cream);
+        font-family: "DM Sans", sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .shell {
+        width: min(1180px, calc(100% - 40px));
+        margin-inline: auto;
+      }
+
+      nav {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        place-items: center;
+        border: 1.5px solid var(--ink);
+        border-radius: 50%;
+        background: var(--lime);
+        font-family: "Fraunces", serif;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+      }
+
+      .hero {
+        min-height: 580px;
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        align-items: center;
+        gap: 20px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .eyebrow {
+        margin: 0 0 18px;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Fraunces", serif;
+      }
+
+      h1 {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(58px, 7vw, 92px);
+        line-height: 0.93;
+        letter-spacing: -0.055em;
+      }
+
+      h1 em {
+        color: var(--green);
+        font-style: italic;
+      }
+
+      .hero-copy {
+        max-width: 530px;
+        margin: 28px 0;
+        font-size: 18px;
+        line-height: 1.65;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 20px;
+        border: 1.5px solid var(--ink);
+        border-radius: 999px;
+        background: var(--lime);
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 4px 4px 0 var(--ink);
+        transition: 160ms ease;
+      }
+
+      .button:hover {
+        transform: translate(2px, 2px);
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+
+      .hero-art {
+        height: 480px;
+        position: relative;
+      }
+
+      .plate {
+        width: 390px;
+        height: 390px;
+        position: absolute;
+        right: 18px;
+        top: 38px;
+        border: 2px solid var(--ink);
+        border-radius: 50%;
+        background:
+          radial-gradient(circle at 50% 50%, transparent 0 40%, var(--ink) 40.5% 41.1%, transparent 41.6%),
+          radial-gradient(circle at 50% 50%, #fffdf7 0 58%, #dce6af 58.5% 59.5%, #fffdf7 60%);
+        box-shadow: 14px 16px 0 rgba(24, 53, 46, 0.08);
+      }
+
+      .food {
+        position: absolute;
+        z-index: 2;
+        filter: drop-shadow(3px 5px 0 rgba(24, 53, 46, 0.12));
+      }
+
+      .orange {
+        width: 112px;
+        height: 112px;
+        right: 302px;
+        top: 126px;
+        border: 2px solid var(--ink);
+        border-radius: 50%;
+        background: var(--orange);
+      }
+
+      .orange::before,
+      .orange::after {
+        content: "";
+        position: absolute;
+        inset: 15px;
+        border: 1.5px solid rgba(24, 53, 46, 0.55);
+        border-radius: 50%;
+      }
+
+      .orange::after {
+        inset: 48px -8px -8px 48px;
+        background: var(--orange);
+      }
+
+      .grain {
+        width: 230px;
+        height: 105px;
+        right: 92px;
+        top: 250px;
+        border: 2px solid var(--ink);
+        border-radius: 55% 45% 48% 52%;
+        background:
+          repeating-radial-gradient(ellipse at 20% 50%, #edc98e 0 8px, #e2b873 9px 11px);
+        transform: rotate(-8deg);
+      }
+
+      .leaf {
+        width: 95px;
+        height: 150px;
+        right: 0;
+        top: 62px;
+        border: 2px solid var(--ink);
+        border-radius: 100% 0 100% 0;
+        background: #83a95d;
+        transform: rotate(22deg);
+      }
+
+      .leaf::after {
+        content: "";
+        width: 2px;
+        height: 130px;
+        position: absolute;
+        left: 46px;
+        top: 10px;
+        background: var(--ink);
+        transform: rotate(-42deg);
+      }
+
+      .section {
+        padding: 96px 0;
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 30px;
+        margin-bottom: 38px;
+      }
+
+      h2 {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(38px, 5vw, 58px);
+        line-height: 1;
+        letter-spacing: -0.035em;
+      }
+
+      .section-heading p {
+        max-width: 390px;
+        margin: 0 0 4px;
+        line-height: 1.6;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .card {
+        min-height: 290px;
+        padding: 28px;
+        border: 1.5px solid var(--ink);
+        border-radius: 22px;
+        background: var(--paper);
+      }
+
+      .card:nth-child(2) {
+        background: #edf2d7;
+        transform: translateY(14px);
+      }
+
+      .card:nth-child(3) {
+        background: #f5dfd2;
+      }
+
+      .card-icon {
+        width: 58px;
+        height: 58px;
+        display: grid;
+        place-items: center;
+        margin-bottom: 42px;
+        border: 1.5px solid var(--ink);
+        border-radius: 50%;
+        background: var(--lime);
+        font-family: "Fraunces", serif;
+        font-size: 24px;
+      }
+
+      .card:nth-child(2) .card-icon {
+        background: var(--pink);
+      }
+
+      .card:nth-child(3) .card-icon {
+        background: var(--orange);
+      }
+
+      .card h3 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+
+      .card p {
+        margin: 0;
+        line-height: 1.55;
+      }
+
+      .facts {
+        background: var(--ink);
+        color: #fffdf7;
+      }
+
+      .facts .shell {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 70px;
+        align-items: center;
+      }
+
+      .fact-panel {
+        position: relative;
+        height: 460px;
+        border: 1.5px solid #aabdaf;
+        border-radius: 230px 230px 24px 24px;
+        background: #315649;
+      }
+
+      .molecule {
+        width: 210px;
+        height: 210px;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        border: 1.5px solid #c7d89d;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .molecule::before,
+      .molecule::after {
+        content: "";
+        width: 300px;
+        height: 1.5px;
+        position: absolute;
+        left: -45px;
+        top: 104px;
+        background: #c7d89d;
+        transform: rotate(45deg);
+      }
+
+      .molecule::after {
+        transform: rotate(-45deg);
+      }
+
+      .atom {
+        width: 54px;
+        height: 54px;
+        position: absolute;
+        z-index: 2;
+        display: grid;
+        place-items: center;
+        border: 1.5px solid #fffdf7;
+        border-radius: 50%;
+        background: var(--lime);
+        color: var(--ink);
+        font-weight: 700;
+      }
+
+      .atom.one { left: -27px; top: 78px; }
+      .atom.two { right: -27px; top: 78px; }
+      .atom.three { left: 78px; bottom: -27px; }
+      .atom.four { left: 78px; top: -27px; }
+
+      .facts h2 {
+        margin-bottom: 38px;
+      }
+
+      .fact-list {
+        display: grid;
+      }
+
+      .fact {
+        display: grid;
+        grid-template-columns: 55px 1fr;
+        gap: 16px;
+        padding: 22px 0;
+        border-top: 1px solid #688278;
+      }
+
+      .fact:last-child {
+        border-bottom: 1px solid #688278;
+      }
+
+      .fact strong {
+        color: var(--lime);
+        font-family: "Fraunces", serif;
+        font-size: 30px;
+      }
+
+      .fact p {
+        margin: 4px 0 0;
+        line-height: 1.55;
+      }
+
+      .sources-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+      }
+
+      .source {
+        min-height: 190px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 20px;
+        border: 1.5px solid var(--ink);
+        border-radius: 18px;
+      }
+
+      .source:nth-child(1) { background: #cfdcf1; }
+      .source:nth-child(2) { background: #f1cf84; }
+      .source:nth-child(3) { background: #d7e8b7; }
+      .source:nth-child(4) { background: #efb7a8; }
+
+      .source b {
+        font-size: 15px;
+      }
+
+      .source span {
+        align-self: end;
+        font-family: "Fraunces", serif;
+        font-size: 38px;
+        line-height: 1;
+      }
+
+      footer {
+        padding: 34px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      footer .shell {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        font-size: 13px;
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 70px 0 30px;
+        }
+
+        .hero-art {
+          height: 430px;
+          max-width: 560px;
+          width: 100%;
+          margin-inline: auto;
+        }
+
+        .cards {
+          grid-template-columns: 1fr;
+        }
+
+        .card:nth-child(2) {
+          transform: none;
+        }
+
+        .facts .shell {
+          grid-template-columns: 1fr;
+        }
+
+        .sources-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 560px) {
+        .shell {
+          width: min(100% - 28px, 1180px);
+        }
+
+        nav {
+          height: 68px;
+        }
+
+        .nav-links a:not(:last-child) {
+          display: none;
+        }
+
+        h1 {
+          font-size: 56px;
+        }
+
+        .hero {
+          padding-top: 48px;
+        }
+
+        .hero-art {
+          height: 330px;
+        }
+
+        .plate {
+          width: 290px;
+          height: 290px;
+          right: 4px;
+          top: 25px;
+        }
+
+        .orange {
+          width: 90px;
+          height: 90px;
+          right: 230px;
+          top: 90px;
+        }
+
+        .grain {
+          width: 180px;
+          height: 85px;
+          right: 54px;
+          top: 190px;
+        }
+
+        .leaf {
+          width: 70px;
+          height: 115px;
+        }
+
+        .section {
+          padding: 70px 0;
+        }
+
+        .section-heading {
+          align-items: start;
+          flex-direction: column;
+        }
+
+        .facts .shell {
+          gap: 42px;
+        }
+
+        .fact-panel {
+          height: 360px;
+        }
+
+        .molecule {
+          width: 170px;
+          height: 170px;
+        }
+
+        .molecule::before,
+        .molecule::after {
+          width: 245px;
+          left: -38px;
+          top: 84px;
+        }
+
+        .atom.one { left: -27px; top: 58px; }
+        .atom.two { right: -27px; top: 58px; }
+        .atom.three { left: 58px; bottom: -27px; }
+        .atom.four { left: 58px; top: -27px; }
+
+        .sources-grid {
+          grid-template-columns: 1fr;
+        }
+
+        footer .shell {
+          align-items: start;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell">
+      <nav aria-label="Navigation principale">
+        <a class="brand" href="#">
+          <span class="brand-mark">C</span>
+          <span>Les glucides</span>
+        </a>
+        <div class="nav-links">
+          <a href="#types">Les types</a>
+          <a href="#role">À quoi servent-ils ?</a>
+          <a href="#sources">Dans ton assiette</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero shell">
+        <div>
+          <p class="eyebrow">Nutrition expliquée simplement</p>
+          <h1>Le carburant de <em>notre corps.</em></h1>
+          <p class="hero-copy">
+            Les glucides sont les principales molécules utilisées par l'organisme
+            pour produire de l'énergie. Encore faut-il savoir les choisir.
+          </p>
+          <a class="button" href="#types">Explorer les glucides <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration d'une assiette équilibrée">
+          <div class="plate"></div>
+          <div class="food orange"></div>
+          <div class="food grain"></div>
+          <div class="food leaf"></div>
+        </div>
+      </section>
+
+      <section class="section" id="types">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Trois familles</p>
+              <h2>Pas tous les glucides se ressemblent.</h2>
+            </div>
+            <p>Leur structure change leur vitesse de digestion — et donc la façon dont ils nourrissent nos cellules.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-icon">1</div>
+              <h3>Les sucres simples</h3>
+              <p>Glucose, fructose ou lactose : ils sont vite absorbés et apportent rapidement de l'énergie.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">2</div>
+              <h3>Les sucres composés</h3>
+              <p>Assemblages de plusieurs molécules, comme le saccharose présent dans le sucre de table.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">3</div>
+              <h3>Les glucides complexes</h3>
+              <p>Féculents et fibres : leur digestion est généralement plus progressive. Ils sont aussi plus rassasiants.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section facts" id="role">
+        <div class="shell">
+          <div class="fact-panel" aria-hidden="true">
+            <div class="molecule">
+              <span class="atom one">C</span>
+              <span class="atom two">C</span>
+              <span class="atom three">O</span>
+              <span class="atom four">H</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow" style="color: var(--lime)">À quoi servent-ils ?</p>
+            <h2>Une énergie prête à l'emploi.</h2>
+            <div class="fact-list">
+              <div class="fact">
+                <strong>01</strong>
+                <p>Le glucose nourrit le cerveau et les muscles. C'est le carburant principal de nos cellules.</p>
+              </div>
+              <div class="fact">
+                <strong>02</strong>
+                <p>L'excès d'énergie peut être stocké sous forme de glycogène dans le foie et les muscles.</p>
+              </div>
+              <div class="fact">
+                <strong>03</strong>
+                <p>Les fibres favorisent le transit et contribuent à la satiété, sans fournir directement d'énergie.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sources">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Dans ton assiette</p>
+              <h2>Les meilleures sources sont variées.</h2>
+            </div>
+            <p>Privilégie les aliments peu transformés et associe-les à des protéines, des lipides ou des fibres.</p>
+          </div>
+
+          <div class="sources-grid">
+            <article class="source">
+              <b>Céréales & légumineuses</b>
+              <span>01</span>
+            </article>
+            <article class="source">
+              <b>Fruits & légumes</b>
+              <span>02</span>
+            </article>
+            <article class="source">
+              <b>Produits céréaliers complets</b>
+              <span>03</span>
+            </article>
+            <article class="source">
+              <b>Produits lactés</b>
+              <span>04</span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <a class="brand" href="#">
+          <span class="brand-mark">C</span>
+          <span>Les glucides</span>
+        </a>
+        <span>Information générale · Pour toute question personnelle, consulte un professionnel de santé.</span>
+      </div>
+    </footer>
+  </body>
+</html>
